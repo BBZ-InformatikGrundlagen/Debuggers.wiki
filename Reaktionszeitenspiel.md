@@ -1,23 +1,27 @@
 Projekt "Reaktionszeitenspiel"
 
+
 Benötigte Komponenten:
-- MicroBit 
-- Anschlussklemmen
+- Micro:bit 
+- externe Knöpfe
 - farbige LEDs
+- Widerstände
 
 
 Muss-Kriterien:
 
-- An den MicroBit sollen zwei Kontaktflächen (für 2 Spieler) per Klemme angeschlossen werden
-- Das Spiel soll über Betätigen des Button A gestartet werden
-- Nach einer definierten Wartezeit soll ein Zeichen über die Anzeige angezeigt werden 
-- Bei Erscheinen des Zeichens soll möglichst schnell die Kontaktfläche berührt werden
-- Der Spieler welcher die Kontaktfläche zuerst berührt soll ein Signal angezeigt bekommen
+- An dem Micro:bit sollen externe Knöpfe (für 2 Spieler) angeschlossen werden
+- Das Spiel soll über betätigen des Button A gestartet werden
+- Nach einer zufälligen Wartezeit soll ein Zeichen über die Anzeige angezeigt werden 
+- Bei erscheinen des Zeichens soll möglichst schnell der Knopf betätigt werden
+- Die LED des Spielers der zuerst gedrückt hat soll leuchten
+- Neustart des Spiels über Button B
 
 Wunsch-Kriterien:
 
-- bei Start soll ein Countdown von 3 nach 1 herunterzählen
-- Anzeige des Gewinners über eine farbige LED (Spieler 1 rot, Spieler 2 grün)
+- Frühstarts sollen ausgeschlossen werden
+- Bei Start soll ein Countdown von 3 nach 1 herunterzählen
+- Anzeige der Reaktionszeit des Gewinners in Sekunden am Display
 - Mehr als 2 Spieler möglich
 
  
