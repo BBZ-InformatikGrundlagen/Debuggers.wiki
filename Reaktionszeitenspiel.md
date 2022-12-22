@@ -14,7 +14,7 @@ Muss-Kriterien:
 - An dem Micro:bit sollen externe Knöpfe (für 2 Spieler) angeschlossen werden
 - Das Spiel soll über betätigen des Button A gestartet werden
 - Nach einer zufälligen Wartezeit soll ein Zeichen über die Anzeige angezeigt werden 
-- Bei erscheinen des Zeichens soll möglichst schnell der Knopf betätigt werden
+- Bei Erscheinen des Zeichens soll möglichst schnell der Knopf betätigt werden
 - Die LED des Spielers der zuerst gedrückt hat soll leuchten
 - Neustart des Spiels über Button B
 
