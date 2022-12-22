@@ -1,5 +1,6 @@
 Projekt "Reaktionszeitenspiel"
 
+Das Ziel unseres Projekts ist die Programmierung eines "Reaktionszeitenspiels". Mehrere Spieler warten auf ein Signal, derjenige, der zuerst mit einem Knopfdruck auf das Signal reagiert, soll optisch angezeigt werden und ist somit der Gewinner.
 
 Benötigte Komponenten:
 - Micro:bit 
